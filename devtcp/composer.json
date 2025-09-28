@@ -1,0 +1,16 @@
+{
+    "name": "rachmantor/devtcp",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/",
+            "core\\": "core/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rachmanto",
+            "email": "usingpcdiscord@gmail.com"
+        }
+    ],
+    "require": {}
+}
